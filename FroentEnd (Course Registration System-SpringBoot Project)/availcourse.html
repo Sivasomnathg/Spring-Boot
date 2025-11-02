@@ -1,0 +1,33 @@
+<html>
+    <head>
+           <script type="text/javascript" src="myjavascript.js"></script>
+           <style>
+            td{
+                background-color: aliceblue;
+            }
+            body{
+                padding: 50px;
+            }
+            th{
+                color: aliceblue;
+            }
+           </style>
+    </head>
+    <body>
+        <table align="center" border="1" style="background-color: black;">
+            <tr>
+                <th width="100">Course Id</th>
+                <th width="150">Course Name</th>
+                <th width="150">Trainer</th>
+                <th width="140">Duration In Weeks</th>
+            </tr>
+
+            <tbody align="center" id="courseTable"></tbody>
+        </table>
+        <script type="text/javascript">
+            window.onload = function(){
+                showCourses();
+            };
+        </script>
+    </body>
+</html>
